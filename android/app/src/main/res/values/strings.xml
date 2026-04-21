@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Drama Diary</string>
+    <string name="title_activity_main">Drama Diary</string>
+    <string name="package_name">com.dramadiary.app</string>
+    <string name="custom_url_scheme">com.dramadiary.app</string>
+</resources>

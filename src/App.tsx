@@ -15,6 +15,7 @@ import { EntryModal } from './components/modals/EntryModal';
 import { JournalModal } from './components/modals/JournalModal';
 import { ImportModal } from './components/modals/ImportModal';
 import { PWAInstallPrompt, useServiceWorker } from './components/PWAInstallPrompt';
+import { MobileInit } from './components/MobileInit';
 import { useAuth } from './hooks/useAuth';
 import { useEntries } from './hooks/useEntries';
 import { useSearch } from './hooks/useSearch';
@@ -26,6 +27,7 @@ export default function App() {
 
   return (
     <>
+      <MobileInit />
       <ErrorBoundary>
         <AppContent />
       </ErrorBoundary>
